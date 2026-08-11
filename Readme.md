@@ -19,12 +19,14 @@
 
 ## 使用方法
 
-`Usage: tagcat <HEADER> <FILE>...`\
+`Usage: tagcat HEADER [-h HEADER...] <FILE>...`\
 
 - HEADER\
-  ヘッダーにつける文字列を定義できます。 複数行に対応。\
+  ヘッダーにつける文字列を定義できます。単一行対応\
   echoコマンドの引数として機能します。\
   - `$FILE` ファイル名
   - `$(<COMMAND>)` 任意のコマンドを実行(環境依存)
+- -h HEADER\
+  HEADERに行を増やす場合に使ってください
 - FILE\
   複数のファイルを指定できます
